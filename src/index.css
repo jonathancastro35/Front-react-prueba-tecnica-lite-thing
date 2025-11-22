@@ -1,0 +1,15 @@
+/* Navbar amarillo puro */
+.navbar-amarillo {
+  background-color: #FFFF00 !important; /* amarillo puro */
+  color: #000; /* texto negro para contraste */
+}
+
+.navbar-amarillo .navbar-brand,
+.navbar-amarillo .nav-link {
+  color: #000 !important; /* asegura que los links sean legibles */
+}
+
+.navbar-amarillo .nav-link:hover {
+  text-decoration: underline;
+  color: #333333 !important; /* hover más oscuro */
+}
